@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       WeInc Website Builder
- * Plugin URI:        https://we.inc
+ * Plugin URI:        https://github.com/umairalisadaqat/build-with-weinc
  * Description:       Add a "Build my website" button, as a shortcode or block, that sends visitors to the WeInc AI website builder.
  * Version:           1.0.3
  * Requires at least: 6.3

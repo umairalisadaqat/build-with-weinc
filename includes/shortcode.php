@@ -1,8 +1,8 @@
 <?php
 /**
- * The [weinc_build_button] shortcode.
+ * The [bwweinc_build_button] shortcode.
  *
- * @package BuildWithWeInc
+ * @package WeIncWebsiteBuilder
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Shortcode handler.
  *
- * Usage: [weinc_build_button text="Build my website" prompt="A cafe site"]
+ * Usage: [bwweinc_build_button text="Build my website" prompt="A cafe site"]
  *
  * @param array|string $atts Shortcode attributes.
  * @return string Button HTML.
@@ -24,7 +24,7 @@ function bwweinc_shortcode( $atts ) {
 			'prompt' => '',
 		),
 		$atts,
-		'weinc_build_button'
+		'bwweinc_build_button'
 	);
 
 	return bwweinc_render_button(
@@ -32,4 +32,4 @@ function bwweinc_shortcode( $atts ) {
 		sanitize_text_field( $atts['prompt'] )
 	);
 }
-add_shortcode( 'weinc_build_button', 'bwweinc_shortcode' );
+add_shortcode( 'bwweinc_build_button', 'bwweinc_shortcode' );

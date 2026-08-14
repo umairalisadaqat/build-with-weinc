@@ -1,8 +1,8 @@
 <?php
 /**
- * The WeInc Build Button editor block (dynamic, rendered server side).
+ * The WeInc Website Builder editor block (dynamic, rendered server side).
  *
- * @package BuildWithWeInc
+ * @package WeIncWebsiteBuilder
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -25,7 +25,7 @@ function bwweinc_register_block() {
 		true
 	);
 
-	wp_set_script_translations( 'bwweinc-block-editor', 'build-with-weinc' );
+	wp_set_script_translations( 'bwweinc-block-editor', 'weinc-website-builder' );
 
 	register_block_type(
 		BWWEINC_PLUGIN_DIR . 'blocks/build-button',

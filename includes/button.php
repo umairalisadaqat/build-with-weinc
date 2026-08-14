@@ -2,7 +2,7 @@
 /**
  * Shared button renderer used by both the shortcode and the block.
  *
- * @package BuildWithWeInc
+ * @package WeIncWebsiteBuilder
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -58,7 +58,7 @@ function bwweinc_render_button( $text = '', $prompt = '' ) {
 	wp_enqueue_style( 'bwweinc-button' );
 
 	if ( '' === trim( (string) $text ) ) {
-		$text = __( 'Build my website', 'build-with-weinc' );
+		$text = __( 'Build my website', 'weinc-website-builder' );
 	}
 
 	return sprintf(

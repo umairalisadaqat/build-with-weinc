@@ -1,11 +1,11 @@
 <?php
 /**
- * Uninstall handler for Build with WeInc.
+ * Uninstall handler for WeInc Website Builder.
  *
  * Removes the single option the plugin stores. The plugin creates no tables,
  * no files, and no other data.
  *
- * @package BuildWithWeInc
+ * @package WeIncWebsiteBuilder
  */
 
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {

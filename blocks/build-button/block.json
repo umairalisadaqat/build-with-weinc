@@ -1,14 +1,14 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
-	"name": "build-with-weinc/build-button",
+	"name": "weinc-website-builder/build-button",
 	"version": "1.0.0",
 	"title": "WeInc Build Button",
 	"category": "widgets",
 	"icon": "hammer",
 	"description": "A button that sends visitors to the WeInc AI website builder.",
 	"keywords": [ "weinc", "website builder", "button" ],
-	"textdomain": "build-with-weinc",
+	"textdomain": "weinc-website-builder",
 	"attributes": {
 		"text": {
 			"type": "string",
